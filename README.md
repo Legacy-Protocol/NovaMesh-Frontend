@@ -1,6 +1,28 @@
 # NovaMesh Frontend
 
-This repository contains the frontend for NovaMesh — an AI agent marketplace built on Stellar.
+NovaMesh is a polished, crypto-native frontend for a next-generation AI agent marketplace, designed to make Stellar-powered agent discovery, payments, and developer monetization feel fast, modern, and trusted.
+
+## Project structure
+
+```text
+NovaMesh-Frontend/
+├── mobile/                  # Expo mobile app skeleton
+├── public/                  # Static web assets
+├── src/                     # React frontend source
+│   ├── components/          # Shared UI components
+│   ├── features/            # Redux slices and domain state
+│   ├── lib/                 # integration helpers and utilities
+│   ├── pages/               # route pages and views
+│   ├── store/               # Redux store configuration
+│   ├── App.tsx              # root React app
+│   ├── main.tsx             # web entrypoint
+│   └── index.css            # Tailwind base styles
+├── package.json             # web app dependencies and scripts
+├── tailwind.config.cjs      # Tailwind CSS config
+├── tsconfig.json            # TypeScript config
+├── vite.config.ts           # Vite build config
+└── README.md                # this file
+```
 
 Quick start
 
